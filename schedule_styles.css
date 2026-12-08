@@ -1,0 +1,165 @@
+@import url("https://googleapis.com");
+
+:root {
+  --base-color: #f8f4ec;
+  --primary-color: #48617d;
+  --bold-color: #0e3b5a;
+  --accent-color: #e56a4b;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Albert Sans", Arial, sans-serif;
+  font-size: 12pt;
+}
+
+body {
+  min-height: 100vh;
+  background-image: conic-gradient(
+    from 121deg,
+    var(--accent-color) 0deg,
+    var(--bold-color) 180deg,
+    var(--accent-color) 180deg,
+    var(--bold-color) 360deg
+  );
+  background-size: cover;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.4;
+  text-wrap: balance;
+  color: var(--base-color);
+  letter-spacing: 0.2px;
+  padding: 5px 10px;
+}
+
+h2 {
+  font-size: clamp(0.8rem, 3.5vw, 1.25rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.4;
+  text-wrap: balance;
+  color: var(--base-color);
+  letter-spacing: 0.2px;
+  padding: 5px 10px;
+  margin: 15px;
+}
+
+/* <--------------------------Navigation Bar Section --------------------------> */
+#navigation-bar {
+  padding: 0.5rem;
+  position: fixed;
+  width: 50vw;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 2rem;
+  border-radius: 50px;
+  border: 3px solid hsl(0, 0%, 100%, 0.25);
+  background: hsl(0, 0%, 100%, 0.2);
+  backdrop-filter: blur(2px);
+  box-shadow: inset 0 0 8px 2px hsl(0, 0%, 100%, 0.25);
+}
+
+#navigation-bar > ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 8rem;
+}
+
+a.navigation {
+  text-decoration: none;
+  color: var(--base-color);
+  font-weight: 500;
+  font-size: 1.1em;
+  letter-spacing: 0.2px;
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+  padding: 5px 10px;
+  background-color: transparent;
+  border-radius: 50px;
+  transition: ease 250ms;
+}
+
+a.navigation::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: 2px solid hsl(0, 0%, 100%, 0.15);
+  background: hsl(0, 0%, 100%, 0.2);
+  backdrop-filter: blur(2px);
+  border-radius: inherit;
+  transform: translate(-50%, -50%) scale(0);
+  z-index: -1;
+  transition: transform ease 0.4s;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--base-color);
+  outline-offset: 3px;
+}
+
+a.navigation:hover,
+a.navigation:focus {
+  font-size: 1.1em;
+}
+
+a.navigation:hover::before,
+a.navigation:focus::before {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.navigation .fa-solid {
+  display: none;
+  transition: ease 300ms;
+}
+
+.navigation:hover .fa-solid,
+.navigation:focus .fa-solid,
+.activePage .fa-solid {
+  display: inline-block;
+}
+
+.navigation:hover .fa-regular,
+.navigation:focus .fa-regular,
+.activePage .fa-regular {
+  display: none;
+}
+
+nav a.activePage {
+  background-color: #e56a4b66;
+  border: 2px solid hsl(0, 0%, 100%, 0.15);
+  backdrop-filter: blur(2px);
+}
+
+main {
+  padding: 0.5rem;
+  width: 70vw;
+  height: 50vh,auto;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 3rem;
+  border-radius: 50px;
+  border: 3px solid hsl(0, 0%, 100%, 0.25);
+  background: hsl(0, 0%, 100%, 0.2);
+  backdrop-filter: blur(2px);
+  box-shadow: inset 0 0 8px 2px hsl(0, 0%, 100%, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+}
