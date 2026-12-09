@@ -16,7 +16,7 @@
         <nav id="navigation-bar">
             <ul>
                 <li class="navigation">
-                    <a class="navigation" href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+                    <a class="navigation activePage" href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
                 </li>
                 <li class="navigation">
                     <a class="navigation" href="schedule.html" target="_blank" rel="noopener noreferrer">Schedule</a>
@@ -42,7 +42,11 @@
                     <label class="day_label" for="thursday">Thursday</label>
                     <input type="checkbox" id="friday" name="day" value="Friday">
                     <label class="day_label" for="friday">Friday</label>
-            </div>
+                    <input type="checkbox" id="saturday" name="day" value="Saturday">
+                    <label class="day_label" for="saturday">Saturday</label>
+                    <input type="checkbox" id="sunday" name="day" value="Sunday">
+                    <label class="day_label" for="sunday">Sunday</label>
+                </div>
             <label id="out_of_form" for="time_available">How much time can you dedicate each workout?</label>
             <div id="time_available_box">
                 <input type="number" id="time_available" name="time_available" placeholder="Ex: 30" min="1" max="120">

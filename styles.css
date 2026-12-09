@@ -194,8 +194,15 @@ main{
     background: hsl(0, 0%, 100%, 0.2);
     backdrop-filter: blur(2px);
     box-shadow: inset 0 0 8px 2px hsl(0, 0%, 100%, 0.25);
-
+    display: flex;
+    flex-wrap: wrap;
 }
+
+#days_of_the_week_box>br{
+  flex-basis: 100%;
+  height: 0;
+}
+
 
 #time_available_box{
     padding: 0.7rem;
@@ -239,4 +246,13 @@ label.day_label{
     display: flex;
     justify-content: center;
     color: var(--bold-color);
+}
+
+#days_of_the_week_box>input[type="checkbox"]{
+    display: none;
+}
+
+#days_of_the_week_box>input[type="checkbox"]:checked+label.day_label{
+    background-color: var(--accent-color);
+    color: var(--base-color);
 }
