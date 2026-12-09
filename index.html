@@ -16,10 +16,10 @@
         <nav id="navigation-bar">
             <ul>
                 <li class="navigation">
-                    <a class="navigation" href="index.html">Home</a>
+                    <a class="navigation" href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
                 </li>
                 <li class="navigation">
-                    <a class="navigation" href="#">Schedule</a>
+                    <a class="navigation" href="schedule.html" target="_blank" rel="noopener noreferrer">Schedule</a>
                 </li>
             </ul>
         </nav>
@@ -45,7 +45,7 @@
             </div>
             <label id="out_of_form" for="time_available">How much time can you dedicate each workout?</label>
             <div id="time_available_box">
-                <input type="text" id="time_available" name="time_available" placeholder="Ex. 30 minutes">
+                <input type="number" id="time_available" name="time_available" placeholder="Ex: 30" min="1" max="120">
             </div>
     </main>
 </body>
