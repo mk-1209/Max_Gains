@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Homepage</title>
+</head>
+<body>
+    <header>
+        <h1> 
+            Fill out the form below
+        </h1>
+        <nav id="navigation-bar">
+            <ul>
+                <li class="navigation">
+                    <a class="navigation activePage" href="form.html" target="_blank" rel="noopener noreferrer">Home</a>
+                </li>
+                <li class="navigation">
+                    <a class="navigation" href="schedule.html" target="_blank" rel="noopener noreferrer">Schedule</a>
+                </li>
+                <li class="navigation">
+                    <a class="navigation" href="tips.html" target="_blank" rel="noopener noreferrer">Tips</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+            <h2>
+                Using the data you provide us, we'll make you a custom workout scheudle!
+            </h2>
+            <form id="data-form" action="schedule.html" method="get">
+            <div id="data-form-1">    
+                <label id="out_of_form" for="days_of_the_week">Select the days of the week you are available:</label>
+                <div id="days_of_the_week_box">
+                    <input type="checkbox" id="monday" name="day" value="Monday">
+                    <label class="day_label" for="monday">Monday</label>
+
+                    <input type="checkbox" id="tuesday" name="day" value="Tuesday">
+                    <label class="day_label" for="tuesday">Tuesday</label>
+
+                    <input type="checkbox" id="wednesday" name="day" value="Wednesday">
+                    <label class="day_label" for="wednesday">Wednesday</label>
+
+                    <input type="checkbox" id="thursday" name="day" value="Thursday">
+                    <label class="day_label" for="thursday">Thursday</label>
+
+                    <input type="checkbox" id="friday" name="day" value="Friday">
+                    <label class="day_label" for="friday">Friday</label>
+
+                    <input type="checkbox" id="saturday" name="day" value="Saturday">
+                    <label class="day_label" for="saturday">Saturday</label>
+
+                    <input type="checkbox" id="sunday" name="day" value="Sunday">
+                    <label class="day_label" for="sunday">Sunday</label>
+                </div>
+            <label id="out_of_form" for="time_available">How much time can you dedicate each workout?</label>
+            <div id="time_available_box">
+                <input type="number" id="time_available" name="time_available" placeholder="Ex: 30" min="1" max="60">
+            </div>
+             <div id="data-form-2">
+            <button type="submit">Submit</button>
+            </div>
+            </form>
+    </main>   
+<script src="script.js" defer></script>
+</body>
+</html> 
