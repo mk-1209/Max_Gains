@@ -21,3 +21,10 @@ Note the following bugs:
 * The navigation bar is bugged, only showing Home as the active button, even when other pages are open
 * The target =_blank, noopener still is likely written incorrectly, as in some instances, clicking on the navigation bar will open a new tab, rather than refresh the old one.
 * I (Krish) coded the pages for display size 75% (which what i always have it set to), rather than 100%, which is why the screen looks messed up. To see what we really had envisioned, we suggest zooming out to around 75-80%.
+
+There are four pages:
+
+1. The welcome page detailing how to start
+2. The page contianing the data form to collect the user's input
+3. The page outputing the schedule creating from the user's input
+4. An additional tip page to provide the user with extra adivce and informaiton
