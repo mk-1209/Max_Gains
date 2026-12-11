@@ -5,13 +5,15 @@ By Max & Krish
 
 * Rather than create the project in CodeAI, we created this in VSCode
 
-  - index.html is Krish's file
+  - index.html, form.html are Krish's files
 
-  - schedule.html is Max's file
+  - schedule.html and schedule_styles.css are Max's files
 
   - styles.css takes portions of previously created code
 
   - schedule_styles is a copy of styles.css, with max's variations, designed for schedule.css
+ 
+  - tips.html was a conjoined effort.
 
 Here's a link to see our project in action:
 https://mk-1209.github.io/Max_Gains/
