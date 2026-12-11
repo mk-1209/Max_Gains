@@ -18,6 +18,8 @@ By Max & Krish
 Here's a link to see our project in action:
 https://mk-1209.github.io/Max_Gains/
 
+(We suggest setting your browser zoom to 75% to see what we had invisioned)
+
 Note the following bugs:
 * The sizing is different between the font in main for schedule.html and index.html compared to the tips in tips.html
 * I (Krish) accidentally coded the pages for display size 75% (which what i always have it set to), rather than 100%, which is why the screen looks messed up. To see what we really had envisioned, we suggest zooming out to around 75-80%.
